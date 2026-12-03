@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Gayathri 👋 | Aspiring Cyber Security Analyst
 
-<!--
-**gayathri20grace17-del/gayathri20grace17-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👀 About Me
+- 🎓 B.Tech Student | Passionate about Cyber Security
+- 🔐 Learning Ethical Hacking, Networking & Linux
+- 🌱 Currently learning Python & Web Security
+- 💡 I love solving problems and building secure things
 
-Here are some ideas to get you started:
+### 🛠️ Skills
+- Python | HTML | CSS | Linux | Git & GitHub
+- Networking Basics | Cyber Security Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Connect With Me
+- GitHub: gayathri20grace17-del
+- LinkedIn: Coming Soon
+
+### ✨ Fun Fact
+- I believe every bug is a chance to learn something new!
+
+> "Stay curious, stay secure." 🔒
